@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "notes": "음성으로 창을 띄우고 옮깁니다. 앱에서 업데이트를 받습니다",
+  "pub_date": "2026-12-25T12:08:29.319Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/nonDeveloper0/hud-releases/releases/download/v0.1.0/hud_0.1.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWHZ3dUxzSlBUT01ORmtCaU5qWHhqUmxJc1FKN2lKTlRlS0pmdGV1aTJiaUd0dnBaZC92SklvRUpsbU9lbWU0ekRXZUVhalRHNnd2K0tlTjFCUGUzd0tBWDlCSkEzYWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAwNTA5CWZpbGU6aHVkXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApmc0lsUjBzdkhjYzhGOHdmVVMyWmVyYkpzWDBuZ09KOURrc2VpcWgzUjlRZDZRYWlmdDdMZEV5aVJQaHpIRzZRekRZc0FSMXhoU2h3ZGtESDJBRkZCZz09Cg==",
+      "format": "nsis-setup",
+      "sha256": "992800cc31951a6d6c0b1a0b8a25503d1a3fafaebb7c76a8177707c89b680bbc"
+    }
+  },
+  "updatekit": {
+    "schema": 1,
+    "kind": "app"
+  }
+}
