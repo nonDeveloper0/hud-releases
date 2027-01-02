@@ -1,13 +1,13 @@
 {
-  "version": "0.2.4",
-  "notes": "화면 창의 잘린 안내 글을 고치고, 설정이 한눈에 보이게 창을 넓혔습니다. 메모와 Notion의 작은 고리가 개수만큼 찹니다. 이름이 긴 위젯을 위쪽 단추에서 구별할 수 있고, 창이 접힌다는 안내가 단추를 가리지 않습니다.",
-  "pub_date": "2027-01-01T10:41:04.609Z",
+  "version": "0.2.6",
+  "notes": "밝은 점과 선이 연결된 반투명 구체가 회전합니다. 시계는 구체 위에 있고 명령을 받으면 바깥 고리가 맞물립니다. 날씨와 구글 캘린더, 오늘 요약, AI 작업 변화 알림, 시각 알림, Windows 음량·재생 제어와 3초 마이크 진단을 추가했습니다.",
+  "pub_date": "2027-01-02T05:12:35.826Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/nonDeveloper0/hud-releases/releases/download/v0.2.4/hud_0.2.4_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWHZ3dUxzSlBUT0lXVlpxSnFBZUF6R3JUclJCMGNzU2IxL1lGK2RsbHZ6Nm5qSFJYd1VSazBkU0g4Z09KRXJsa1pjRmdxMm1nc1ZBNWdRRWJCZlJ1MVBVdmF0UnNvQ2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwMDY0CWZpbGU6aHVkXzAuMi40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNApKVG9yWlBqeHg4T240dVVvc2JIL1gxOXdWaXFUc2FvN3hKZllmU0VPRHNNWEpyWU1vZEs0RFhmamtMVmM2WU94ZTg4S1hCZzNoTmxibUtzeS9pd3JEUT09Cg==",
+      "url": "https://github.com/nonDeveloper0/hud-releases/releases/download/v0.2.6/hud_0.2.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWHZ3dUxzSlBUT0d0NGR1c2UrY3BBQXUvam9reG9ETmwrLzNrMXczVFltZU15cFp1MlBiUzRIQnVvSUNRdGdROVVpK29NdDlPcEQzalVCeFZRNGo5M2NHSFhGMGRTOUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY2NzU1CWZpbGU6aHVkXzAuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNgpxRnJmQi9sVVBsekxGenZiNjFmTmV2Zy9XYlJNKy93Tk5DWm9NN05hQmNZUmdTU3kxeXpqK3hxcitMVWR1OThLRy9BZDNBMS9CRmx3NGhFZXpvRDdEUT09Cg==",
       "format": "nsis-setup",
-      "sha256": "2ee1ea58431e5c4e2cf2c19ee070c5769e6803cf9e31646a761be42210ca54f4"
+      "sha256": "72dc23a891400e34eeb53c6e64a2d9b605fe18871bc819d89a01125657141d22"
     }
   },
   "updatekit": {
